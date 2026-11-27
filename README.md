@@ -1,0 +1,1 @@
+# Meri-Vanguelova-Pdf-Resources
